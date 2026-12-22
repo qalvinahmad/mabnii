@@ -41,6 +41,10 @@
 <img src="assets/previews/mobile-6.png" width="135" alt="Tenant portal on a phone">
 </p>
 
+## Photo credits
+
+The building photos are illustrations from Unsplash ([Unsplash License](https://unsplash.com/license)), with the sky removed. Image ids: `photo-1545324418-cc1a3fa10c00`, `photo-1479839672679-a46483c0e7c8`.
+
 ## Stack
 
 Next.js, React, TypeScript, Tailwind CSS, Zustand, Recharts. A React Native (Expo) app lives in the same private repository.
